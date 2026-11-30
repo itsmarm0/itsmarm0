@@ -1,9 +1,9 @@
 ## Hi there 👋 My name is Maryam Mohammadi.
 
 
- 🔭 I’m a senior CS student at Kharazmi university.
+ 🔭 I’m a Graduate CS student at Memorial University.
  
- 🌱 I’m currently learning unity game engine & blender. I also am learning more about Computer Vision and Machine learning.
+ 🌱 I’m currently learning unity game engine & blender.
  
  😄 I really love exploring and learning new things.
  
